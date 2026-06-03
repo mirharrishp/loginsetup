@@ -1,0 +1,42 @@
+body{
+    
+    
+    background: linear-gradient(lightgreen,skyblue);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+}
+
+h1{
+    font-family: sans-serif, 'Times New Roman',;
+    color: darkorange;
+    align-items: center;
+}
+
+h2{
+    font-family: 'Times New Roman';
+    color: rgb(38, 160, 59);
+    align-items: center;
+}
+h3{
+    font-family: 'Times New Roman';
+    color: rgb(221, 225, 10);
+    align-items: center;  font-family: 'Times New Roman';
+}
+
+.odd{
+    color:bisque;
+    background-color: blueviolet;
+}
+.even{
+    color:navajowhite;
+    background-color: azure;
+}
+img{
+align-content : center;
+width: 100px;
+height: 200px;
+}
+
+    
+
